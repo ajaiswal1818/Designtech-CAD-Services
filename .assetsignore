@@ -1,0 +1,10 @@
+# Publish only files used by the live site.
+/*
+!/index.html
+!/styles.css
+!/site.js
+!/image.png
+!/assets/
+/assets/*
+!/assets/abhishek-teal.webp
+!/assets/favicon.svg
